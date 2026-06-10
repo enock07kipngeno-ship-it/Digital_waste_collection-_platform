@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Waste Collection Platform</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+
+    <style>
+        body {
+            background-image: url("static/images/stock.jpg");
+            background-repeat: no-repeat;
+            background-size: cover;
+            background-attachment: fixed;
+            font-weight: 100;
+            font-style: normal;
+        }
+    </style>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark  shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand fw-bold fs-4 fw-bold" href="/">
+                <i class="bi bi-recycle"></i> Digital Waste Collection Platform
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse pe-5" id="navbarNav">
+                <div class="ms-auto d-flex gap-2 bg-success">
+                    <a href="{% url 'login' %}" class="btn btn-outline-light pe-5">
+                        <i class="bi bi-box-arrow-in-right "></i> Login
+                    </a>
+                    <a href="{% url 'register' %}" class="btn btn-light fw-bold bg-success">
+                        <i class="bi bi-person-plus"></i> Register
+                    </a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- HERO SECTION -->
+    <section class=" text-white py-5">
+        <div class="container py-5">
+            <div class="row align-items-center">
+                <div class="col-lg-6 mb-4 mb-lg-0">
+                    <span class="badge bg-light text-success mb-3 px-3 py-2">Eco-Friendly Solution</span>
+                    <h1 class="display-4 fw-bold mb-3">Smart Digital Waste Collection Platform</h1>
+                    <p class="lead mb-4">
+                        Connect with verified waste collectors instantly. Dispose of your e-waste, 
+                        plastics, and metals responsibly while keeping your city clean.
+                    </p>
+                    <div class="d-grid gap-3 d-sm-flex mb-4">
+                        <a href="/register/" class="btn btn-light btn-lg px-4 fw-bold shadow">
+                            <i class="bi bi-rocket-takeoff"></i> Get Started Free
+                        </a>
+                        <a href="/login/" class="btn btn-outline-light btn-lg px-4">
+                            <i class="bi bi-person-check"></i> Sign In
+                        </a>
+                    </div>
+                    <div class="row text-center">
+                        <div class="col-4">
+                            <h3 class="fw-bold">500+</h3>
+                            <small>Users</small>
+                        </div>
+                        <div class="col-4">
+                            <h3 class="fw-bold">1200+</h3>
+                            <small>Requests</small>
+                        </div>
+                        <div class="col-4">
+                            <h3 class="fw-bold">50+</h3>
+                            <small>Collectors</small
